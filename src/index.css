@@ -1,0 +1,15 @@
+@import url('https://rsms.me/inter/inter.css');
+@import '@dtsl/css-design-tokens/dist/index.css';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sib-typo_font-family--body, 'Inter', sans-serif);
+  background: var(--sib-color_surface-white-background);
+  color: var(--sib-color_content-primary);
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--sib-typo_text-sm-font-size);
+}
